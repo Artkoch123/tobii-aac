@@ -1,0 +1,159 @@
+{
+    "items": [
+        {
+            "url_image": "Eat.jpg",
+            "category_id": 0,
+            "name": "Category"
+        },
+        {
+            "url_image": "Apple.jpg",
+            "category_id": 0,
+            "name": "Apple"
+        },
+        {
+            "url_image": "Bread.jpg",
+            "category_id": 0,
+            "name": "Bread"
+        },
+        {
+            "url_image": "Burger.jpg",
+            "category_id": 0,
+            "name": "Burger"
+        },
+        {
+            "url_image": "Cake.jpg",
+            "category_id": 0,
+            "name": "Cake"
+        },
+        {
+            "url_image": "Chips.jpg",
+            "category_id": 0,
+            "name": "Chips"
+        },
+        {
+            "url_image": "Pear.jpg",
+            "category_id": 0,
+            "name": "Pear"
+        },
+        {
+            "url_image": "Sausage.jpg",
+            "category_id": 0,
+            "name": "Sausage"
+        },
+        {
+            "url_image": "Chops.jpg",
+            "category_id": 0,
+            "name": "Chops"
+        },
+        {
+            "url_image": "Сandy.jpg",
+            "category_id": 0,
+            "name": "Сandy"
+        },
+        {
+            "url_image": "Сheese.jpg",
+            "category_id": 0,
+            "name": "Сheese"
+        },
+        {
+            "url_image": "Сloth.jpg",
+            "category_id": 1,
+            "name": "Category"
+        },
+        {
+            "url_image": "Cap.jpg",
+            "category_id": 1,
+            "name": "Cap"
+        },
+        {
+            "url_image": "Gloves.jpg",
+            "category_id": 1,
+            "name": "Gloves"
+        },
+        {
+            "url_image": "Hat.jpg",
+            "category_id": 1,
+            "name": "Hat"
+        },
+        {
+            "url_image": "Jacket.jpg",
+            "category_id": 1,
+            "name": "Jacket"
+        },
+        {
+            "url_image": "Jeans.jpg",
+            "category_id": 1,
+            "name": "Jeans"
+        },
+        {
+            "url_image": "Short.jpg",
+            "category_id": 1,
+            "name": "Short"
+        },
+        {
+            "url_image": "Skirt.jpg",
+            "category_id": 1,
+            "name": "Skirt"
+        },
+        {
+            "url_image": "T_short.jpg",
+            "category_id": 1,
+            "name": "T_short"
+        },
+        {
+            "url_image": "Vest.jpg",
+            "category_id": 1,
+            "name": "Vest"
+        },
+        {
+            "url_image": "Action.jpg",
+            "category_id": 2,
+            "name": "Category"
+        },
+        {
+            "url_image": "Dream.jpg",
+            "category_id": 2,
+            "name": "Dream"
+        },
+        {
+            "url_image": "Drink.jpg",
+            "category_id": 2,
+            "name": "Drink"
+        },
+        {
+            "url_image": "Eating.jpg",
+            "category_id": 2,
+            "name": "Eating"
+        },
+        {
+            "url_image": "Get_angry.jpg",
+            "category_id": 2,
+            "name": "Get_angry"
+        },
+        {
+            "url_image": "Hear.jpg",
+            "category_id": 2,
+            "name": "Hear"
+        },
+        {
+            "url_image": "Is_studying.jpg",
+            "category_id": 2,
+            "name": "Is_studying"
+        },
+        {
+            "url_image": "Jump.jpg",
+            "category_id": 2,
+            "name": "Jump"
+        },
+        {
+            "url_image": "Play.jpg",
+            "category_id": 2,
+            "name": "Play"
+        },
+        {
+            "url_image": "Speak.jpg",
+            "category_id": 2,
+            "name": "Speak"
+        }
+    ]
+}

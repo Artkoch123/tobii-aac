@@ -1,0 +1,494 @@
+{
+    "items": [
+        {
+            "url_image": "Apple.jpg",
+            "category_id": 0,
+            "name": "Яблоко"
+        },
+        {
+            "url_image": "Bread.jpg",
+            "category_id": 0,
+            "name": "Хлеб"
+        },
+        {
+            "url_image": "Burger.jpg",
+            "category_id": 0,
+            "name": "Бургер"
+        },
+        {
+            "url_image": "Cake.jpg",
+            "category_id": 0,
+            "name": "Торт"
+        },
+        {
+            "url_image": "Chips.jpg",
+            "category_id": 0,
+            "name": "Чипсы"
+        },
+        {
+            "url_image": "Pear.jpg",
+            "category_id": 0,
+            "name": "Груша"
+        },
+        {
+            "url_image": "Sausage.jpg",
+            "category_id": 0,
+            "name": "Сасика"
+        },
+        {
+            "url_image": "Chops.jpg",
+            "category_id": 0,
+            "name": "Котлеты"
+        },
+        {
+            "url_image": "Сandy.jpg",
+            "category_id": 0,
+            "name": "Конфеты"
+        },
+        {
+            "url_image": "Сheese.jpg",
+            "category_id": 0,
+            "name": "Сыр"
+        },
+        {
+            "url_image": "Chocolate.jpg",
+            "category_id": 0,
+            "name": "Шоколад"
+        },
+        {
+            "url_image": "Brearfast.jpg",
+            "category_id": 0,
+            "name": "Завтрак"
+        },
+        {
+            "url_image": "Dinner.jpg",
+            "category_id": 0,
+            "name": "Обед"
+        },
+        {
+            "url_image": "Porridge.jpg",
+            "category_id": 0,
+            "name": "Каша"
+        },
+        {
+            "url_image": "Salad.jpg",
+            "category_id": 0,
+            "name": "Салат"
+        },
+        {
+            "url_image": "Soup.jpg",
+            "category_id": 0,
+            "name": "Суп"
+        },
+        {
+            "url_image": "Supper.jpg",
+            "category_id": 0,
+            "name": "Ужин"
+        },
+        {
+            "url_image": "Water.jpg",
+            "category_id": 0,
+            "name": "Вода"
+        },
+        {
+            "url_image": "Cap.jpg",
+            "category_id": 1,
+            "name": "Кепка"
+        },
+        {
+            "url_image": "Gloves.jpg",
+            "category_id": 1,
+            "name": "Перчатка"
+        },
+        {
+            "url_image": "Hat.jpg",
+            "category_id": 1,
+            "name": "Шапка"
+        },
+        {
+            "url_image": "Underpants.jpg",
+            "category_id": 1,
+            "name": "Трусы"
+        },
+        {
+            "url_image": "Jeans.jpg",
+            "category_id": 1,
+            "name": "Джинсы"
+        },
+        {
+            "url_image": "Short.jpg",
+            "category_id": 1,
+            "name": "Шорты"
+        },
+        {
+            "url_image": "Slippers.jpg",
+            "category_id": 1,
+            "name": "Тапки"
+        },
+        {
+            "url_image": "T_short.jpg",
+            "category_id": 1,
+            "name": "Футболка"
+        },
+        {
+            "url_image": "Vest.jpg",
+            "category_id": 1,
+            "name": "Желетка"
+        },
+        {
+            "url_image": "Trousers.jpg",
+            "category_id": 1,
+            "name": "Штаны"
+        },
+        {
+            "url_image": "Socks.jpg",
+            "category_id": 1,
+            "name": "Носки"
+        },
+        {
+            "url_image": "Singlet.jpg",
+            "category_id": 1,
+            "name": "Майка"
+        },
+        {
+            "url_image": "Dream.jpg",
+            "category_id": 2,
+            "name": "Мечтать"
+        },
+        {
+            "url_image": "to_drink.jpg",
+            "category_id": 2,
+            "name": "Пить"
+        },
+        {
+            "url_image": "to_eat.jpg",
+            "category_id": 2,
+            "name": "Кушать"
+        },
+        {
+            "url_image": "Get_angry.jpg",
+            "category_id": 2,
+            "name": "Злиться"
+        },
+        {
+            "url_image": "Hear.jpg",
+            "category_id": 2,
+            "name": "Слушать"
+        },
+        {
+            "url_image": "write.jpg",
+            "category_id": 2,
+            "name": "Писать"
+        },
+        {
+            "url_image": "Jump.jpg",
+            "category_id": 2,
+            "name": "Прыгать"
+        },
+        {
+            "url_image": "Play.jpg",
+            "category_id": 2,
+            "name": "Играть"
+        },
+        {
+            "url_image": "Speak.jpg",
+            "category_id": 2,
+            "name": "Говорить"
+        },
+        {
+            "url_image": "bathe.jpg",
+            "category_id": 2,
+            "name": "Мыться"
+        },
+        {
+            "url_image": "callphone.jpg",
+            "category_id": 2,
+            "name": "Звонить"
+        },
+        {
+            "url_image": "help.jpg",
+            "category_id": 2,
+            "name": "Помогать"
+        },
+        {
+            "url_image": "leave.jpg",
+            "category_id": 2,
+            "name": "Выйти"
+        },
+        {
+            "url_image": "need.jpg",
+            "category_id": 2,
+            "name": "Желать"
+        },
+        {
+            "url_image": "toiron.jpg",
+            "category_id": 2,
+            "name": "Гладить"
+        },
+        {
+            "url_image": "tobrush.jpg",
+            "category_id": 2,
+            "name": "Чистить"
+        },
+        {
+            "url_image": "touch.jpg",
+            "category_id": 2,
+            "name": "Трогать"
+        },
+        {
+            "url_image": "wash.jpg",
+            "category_id": 2,
+            "name": "Мыть"
+        },
+        {
+            "url_image": "watch.jpg",
+            "category_id": 2,
+            "name": "Смотреть"
+        },
+        {
+            "url_image": "to_study.jpg",
+            "category_id": 2,
+            "name": "Учиться"
+        },
+        {
+            "url_image": "fork.jpg",
+            "category_id": 3,
+            "name": "Вилка"
+        },
+        {
+            "url_image": "knife.jpg",
+            "category_id": 3,
+            "name": "Нож"
+        },
+        {
+            "url_image": "mug.jpg",
+            "category_id": 3,
+            "name": "Кружка"
+        },
+        {
+            "url_image": "plate.jpg",
+            "category_id": 3,
+            "name": "Тарелка"
+        },
+        {
+            "url_image": "spoon.jpg",
+            "category_id": 3,
+            "name": "Ложка"
+        },
+        {
+            "url_image": "computer.jpg",
+            "category_id": 4,
+            "name": "Компьютер"
+        },
+        {
+            "url_image": "fridge.jpg",
+            "category_id": 4,
+            "name": "Холодильник"
+        },
+        {
+            "url_image": "iron.jpg",
+            "category_id": 4,
+            "name": "Утюг"
+        },
+        {
+            "url_image": "kettle.jpg",
+            "category_id": 4,
+            "name": "Чайник"
+        },
+        {
+            "url_image": "monitor.jpg",
+            "category_id": 4,
+            "name": "Монитор"
+        },
+        {
+            "url_image": "phone.jpg",
+            "category_id": 4,
+            "name": "Телефон"
+        },
+        {
+            "url_image": "screen.jpg",
+            "category_id": 4,
+            "name": "Экран"
+        },
+        {
+            "url_image": "stove.jpg",
+            "category_id": 4,
+            "name": "Плита"
+        },
+        {
+            "url_image": "tv.jpg",
+            "category_id": 4,
+            "name": "Телевизор"
+        },
+        {
+            "url_image": "washmachine.jpg",
+            "category_id": 4,
+            "name": "Стиральная машина"
+        },
+        {
+            "url_image": "bed.jpg",
+            "category_id": 5,
+            "name": "Кровать"
+        },
+        {
+            "url_image": "blanket.jpg",
+            "category_id": 5,
+            "name": "Одеяло"
+        },
+        {
+            "url_image": "pillow.jpg",
+            "category_id": 5,
+            "name": "Подушка"
+        },
+        {
+            "url_image": "pillowcase.jpg",
+            "category_id": 5,
+            "name": "Наволочка"
+        },
+        {
+            "url_image": "teethbrush.jpg",
+            "category_id": 6,
+            "name": "Зубная щётка"
+        },
+        {
+            "url_image": "toothpaste.jpg",
+            "category_id": 6,
+            "name": "Зубная паста"
+        },
+        {
+            "url_image": "hi.jpg",
+            "category_id": 7,
+            "name": "Привет"
+        },
+        {
+            "url_image": "please.jpg",
+            "category_id": 7,
+            "name": "Пожалуйста"
+        },
+        {
+            "url_image": "youmany.jpg",
+            "category_id": 7,
+            "name": "Вы"
+        },
+        {
+            "url_image": "you.jpg",
+            "category_id": 7,
+            "name": "Ты"
+        },
+        {
+            "url_image": "work.jpg",
+            "category_id": 7,
+            "name": "Работа"
+        },
+        {
+            "url_image": "biru.jpg",
+            "category_id": 8,
+            "name": "Бирюзовый"
+        },
+        {
+            "url_image": "black.jpg",
+            "category_id": 8,
+            "name": "Чёрный"
+        },
+        {
+            "url_image": "brown.jpg",
+            "category_id": 8,
+            "name": "Коричневый"
+        },
+        {
+            "url_image": "golden.jpg",
+            "category_id": 8,
+            "name": "Золотой"
+        },
+        {
+            "url_image": "green.jpg",
+            "category_id": 8,
+            "name": "Зелёный"
+        },
+        {
+            "url_image": "lblue.jpg",
+            "category_id": 8,
+            "name": "Голубой"
+        },
+        {
+            "url_image": "nefrite.jpg",
+            "category_id": 8,
+            "name": "Нефритовый"
+        },
+        {
+            "url_image": "orangecol.jpg",
+            "category_id": 8,
+            "name": "Оранжевый"
+        },
+        {
+            "url_image": "purple.jpg",
+            "category_id": 8,
+            "name": "Фиолетовый"
+        },
+        {
+            "url_image": "red.jpg",
+            "category_id": 8,
+            "name": "Красный"
+        },
+        {
+            "url_image": "white.jpg",
+            "category_id": 8,
+            "name": "Белый"
+        },
+        {
+            "url_image": "yellow.jpg",
+            "category_id": 8,
+            "name": "Жёлтый"
+        },
+        {
+            "url_image": "rainbowgrad.jpg",
+            "category_id": 8,
+            "name": "Радужный"
+        },
+        {
+            "url_image": "Eat.jpg",
+            "category_id": 0,
+            "name": "Category"
+        },
+        {
+            "url_image": "Action.jpg",
+            "category_id": 2,
+            "name": "Category"
+        },
+        {
+            "url_image": "Сloth.jpg",
+            "category_id": 1,
+            "name": "Category"
+        },
+        {
+            "url_image": "Tableware.jpg",
+            "category_id": 3,
+            "name": "Category"
+        },
+        {
+            "url_image": "appliances.jpg",
+            "category_id": 4,
+            "name": "Category"
+        },
+        {
+            "url_image": "linen.jpg",
+            "category_id": 5,
+            "name": "Category"
+        },
+        {
+            "url_image": "gigiena.jpg",
+            "category_id": 6,
+            "name": "Category"
+        },
+        {
+            "url_image": "dialoge.jpg",
+            "category_id": 7,
+            "name": "Category"
+        },
+        {
+            "url_image": "color.jpg",
+            "category_id": 8,
+            "name": "Category"
+        }
+    ]
+}
